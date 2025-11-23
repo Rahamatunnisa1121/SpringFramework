@@ -12,6 +12,7 @@
     <!--  <bean id="vehicle" class="com.ruhi.Telusko.Bike"/> -->
 	<bean id="tyre" class="com.ruhi.Telusko.Tyre" >
 		<!--<property name="brand" value="MRF"></property>--><!-- uses setter method to set value -->
+		<!-- using constructor -->
 		<constructor-arg value="MRF"></constructor-arg>
 	</bean>
 </beans>
