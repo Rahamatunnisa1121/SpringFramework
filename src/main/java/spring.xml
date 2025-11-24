@@ -9,10 +9,5 @@
            http://www.springframework.org/schema/context/spring-context-4.0.xsd">
 
 	<context:component-scan base-package="com.ruhi.Telusko"></context:component-scan>
-    <!--  <bean id="vehicle" class="com.ruhi.Telusko.Bike"/> -->
-	<bean id="tyre" class="com.ruhi.Telusko.Tyre" >
-		<!--<property name="brand" value="MRF"></property>--><!-- uses setter method to set value -->
-		<!-- using constructor -->
-		<constructor-arg value="MRF"></constructor-arg>
-	</bean>
+    <bean id="vehicle" class="com.ruhi.Telusko.Car"/> 
 </beans>
